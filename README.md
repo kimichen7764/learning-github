@@ -117,7 +117,7 @@ git commit -m "Add branch practice notes"
 git push -u origin feature/git-branch-practice
 ```
 
-## 下一步：Pull Request
+## 第六步：Pull Request
 
 在 GitHub 上创建 Pull Request：
 
@@ -125,11 +125,36 @@ git push -u origin feature/git-branch-practice
 https://github.com/kimichen7764/learning-github/pull/new/feature/git-branch-practice
 ```
 
+在本地查看这个 PR 大概会改哪些文件：
+
+```bash
+git diff --stat main...feature/git-branch-practice
+```
+
+在本地查看具体代码差异：
+
+```bash
+git diff main...feature/git-branch-practice
+```
+
+Pull Request 页面重点看：
+
+- base 分支是不是 `main`
+- compare 分支是不是 `feature/git-branch-practice`
+- Files changed 里是否只有预期改动
+- 没有 token、密码、配置文件等敏感内容
+
 合并 Pull Request 后，本地同步 `main`：
 
 ```bash
 git switch main
 git pull
+```
+
+如果 GitHub 上已经合并并删除远程分支，本地也可以删除练习分支：
+
+```bash
+git branch -d feature/git-branch-practice
 ```
 
 ## 后续要学习的命令
