@@ -157,6 +157,56 @@ git pull
 git branch -d feature/git-branch-practice
 ```
 
+## 第七步：安装 GitHub CLI
+
+检查是否已经安装 `gh`：
+
+```bash
+command -v gh
+```
+
+使用 Homebrew 安装 GitHub CLI：
+
+```bash
+brew install gh
+```
+
+查看版本：
+
+```bash
+gh --version
+```
+
+检查登录状态：
+
+```bash
+gh auth status
+```
+
+如果还没有登录，可以运行：
+
+```bash
+gh auth login
+```
+
+登录后，可以用 GitHub CLI 创建 Pull Request：
+
+```bash
+gh pr create --base main --head feature/git-branch-practice
+```
+
+查看当前仓库的 Pull Request：
+
+```bash
+gh pr list
+```
+
+查看当前分支对应的 Pull Request：
+
+```bash
+gh pr view
+```
+
 ## 后续要学习的命令
 
 查看提交历史：
