@@ -7,3 +7,11 @@
 - 初始化本地 Git 仓库
 - 创建第一个文件
 - 学习 `git status`、`git add`、`git commit`
+
+## 日常工作流
+
+1. 修改文件
+2. 使用 `git status` 查看变化
+3. 使用 `git add` 暂存变化
+4. 使用 `git commit` 保存到本地历史
+5. 使用 `git push` 同步到 GitHub
